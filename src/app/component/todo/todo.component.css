@@ -1,0 +1,40 @@
+
+.sidbar{
+padding: 15px;
+color: red;
+}
+.container{
+    width: 300;
+    margin: 40px;
+    text-align: center;
+}
+input{
+    width: 200;
+    padding: 6px;
+    margin-right: 5px;
+}
+button{
+    padding: 6px 12px;
+    cursor: pointer;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+li{
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    background: blue;
+    color: yellow;
+    margin-top: 6px;
+    padding: 8px;
+}
+.delete{
+    background: red;
+    color: white;
+}
+/* .update{
+    background-color: yellow;
+    color: pink;
+} */
